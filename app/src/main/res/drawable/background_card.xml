@@ -1,0 +1,29 @@
+<!--
+===============================================
+Name    : Spencer Fritz
+Date Due: 13 December 2026
+Desc.   : Shut the Box
+===============================================
+-->
+
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!--card color-->
+    <solid android:color="@color/card_background" />
+
+    <!--rounded corners-->
+    <corners android:radius="16dp" />
+
+    <!--card border-->
+    <stroke
+        android:width="2dp"
+        android:color="@color/accent" />
+
+    <padding
+        android:bottom="4dp"
+        android:left="4dp"
+        android:right="4dp"
+        android:top="4dp" />
+
+</shape>

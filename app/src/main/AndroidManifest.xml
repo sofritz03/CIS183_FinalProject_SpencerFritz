@@ -1,0 +1,61 @@
+<!--
+===============================================
+Name    : Spencer Fritz
+Date Due: 13 December 2026
+Desc.   : Shut the Box
+===============================================
+-->
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Shut the Box"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.CIS183_FinalProject_SpencerFritz">
+
+        <!--scores-->
+        <activity
+            android:name=".ScoresActivity"
+            android:exported="false" />
+
+        <!--game-->
+        <activity
+            android:name=".GameActivity"
+            android:exported="false" />
+
+        <!--profile-->
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false" />
+
+        <!--main menu-->
+        <activity
+            android:name=".MainMenuActivity"
+            android:exported="false" />
+
+        <!--registration-->
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false" />
+
+        <!--login and launcher-->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+
+            <intent-filter>
+
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+
+            </intent-filter>
+
+        </activity>
+
+    </application>
+
+</manifest>

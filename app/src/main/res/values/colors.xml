@@ -1,0 +1,39 @@
+<!--
+===============================================
+Name    : Spencer Fritz
+Date Due: 13 December 2026
+Desc.   : Shut the Box
+===============================================
+-->
+
+<resources>
+
+    <!--main colors-->
+    <color name="primary">#8E4585</color>
+    <color name="primary_dark">#63305D</color>
+    <color name="secondary">#996666</color>
+    <color name="accent">#DCA1A1</color>
+    <color name="danger">#8F3949</color>
+
+    <!--text colors-->
+    <color name="white">#FFFFFF</color>
+    <color name="text_dark">#3A3035</color>
+    <color name="text_hint">#756A70</color>
+
+    <!--game colors-->
+    <color name="tile_open">#DCA1A1</color>
+    <color name="tile_selected">#8E4585</color>
+    <color name="tile_unavailable">#B5ADB1</color>
+    <color name="tile_closed">#4A4A4A</color>
+
+    <!--background colors-->
+    <color name="page_top">#8E4585</color>
+    <color name="page_bottom">#4A4A4A</color>
+    <color name="card_background">#FFF7FA</color>
+    <color name="input_background">#FFFFFF</color>
+    <color name="input_border">#DCA1A1</color>
+
+    <!--default colors-->
+    <color name="black">#000000</color>
+
+</resources>

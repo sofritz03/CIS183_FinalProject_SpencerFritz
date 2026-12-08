@@ -1,0 +1,28 @@
+<!--
+===============================================
+Name    : Spencer Fritz
+Date Due: 13 December 2026
+Desc.   : Shut the Box
+===============================================
+-->
+
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!--app theme-->
+    <style name="Base.Theme.CIS183_FinalProject_SpencerFritz" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorSecondary">@color/secondary</item>
+
+        <item name="android:navigationBarColor">@color/page_bottom</item>
+        <item name="android:statusBarColor">@color/page_top</item>
+
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+    </style>
+
+    <!--main app theme-->
+    <style name="Theme.CIS183_FinalProject_SpencerFritz" parent="Base.Theme.CIS183_FinalProject_SpencerFritz" />
+
+</resources>
